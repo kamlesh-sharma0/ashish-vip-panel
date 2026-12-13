@@ -4,6 +4,7 @@ namespace Config;
 
 use App\Filters\AuthFilter;
 use App\Filters\AdminFilter;
+use App\Filters\ExpiryFilter;
 use CodeIgniter\Config\BaseConfig;
 use CodeIgniter\Filters\CSRF;
 use CodeIgniter\Filters\DebugToolbar;
@@ -23,6 +24,7 @@ class Filters extends BaseConfig
 		'honeypot' => Honeypot::class,
 		'auth'     => AuthFilter::class,
 		'admin'    => AdminFilter::class,
+		'expiry'   => ExpiryFilter::class,
 	];
 
 	/**
@@ -33,6 +35,8 @@ class Filters extends BaseConfig
 	 */
 	public $globals = [
 		'before' => [
+			// Panel sale validity: once expired, every page shows the DM page.
+			'expiry',
 			'csrf' => [
 				'except' => [
 					'connect',

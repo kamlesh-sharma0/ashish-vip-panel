@@ -262,7 +262,8 @@ LOCK TABLES `users` WRITE;
 ALTER TABLE `users` DISABLE KEYS;
 INSERT INTO `users` VALUES
 (4,'srcwala1','Srcwala1',100,1,1,NULL,'$2y$08$8bdqswtDnn6vD1Yw6eE8/eswj8Xgb/lbJdm79fpVaiPpjBBj8GVFO','127.0.0.1','2028-01-01 23:59:59','srcwala1@example.com',NULL,NULL,'2026-12-13 11:34:25','2026-12-13 11:34:25'),
-(5,'ashish','Ashish',0,1,1,NULL,'$2y$08$8tqNssZVjp7WmZD/5rj0.u2bKqI1Li9HbrATdUna5z8UAypxNsEs6','127.0.0.1','2030-12-31 23:59:59','ashish@example.com',NULL,NULL,'2026-12-13 23:59:59','2026-12-13 23:59:59');
+(5,'ashish','Ashish',0,1,1,NULL,'$2y$08$8tqNssZVjp7WmZD/5rj0.u2bKqI1Li9HbrATdUna5z8UAypxNsEs6','127.0.0.1','2030-12-31 23:59:59','ashish@example.com',NULL,NULL,'2026-12-13 23:59:59','2026-12-13 23:59:59'),
+(6,'vibeglint','VIBEGLINT',0,1,1,NULL,'$2y$08$IX.bAY/YjvV7qnV34h3NNusLo1Suucgbu8pJ1PbmhUO5mIAr7bNBC','127.0.0.1','2035-12-31 23:59:59','vibeglint@example.com',NULL,NULL,'2026-12-14 00:30:00','2026-12-14 00:30:00');
 ALTER TABLE `users` ENABLE KEYS;
 UNLOCK TABLES;
 COMMIT;
