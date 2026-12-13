@@ -22,7 +22,7 @@ class Panel extends BaseConfig
     public string $contact = 'KAMLESHMODZZ';
 
     /** Main line shown on the expired page. */
-    public string $soldMessage = 'YE PANNEL SELL KIYA 30 DAYS KE LIYE SIRF';
+    public string $soldMessage = 'VALIDITY EXPIRED';
 
     public function __construct()
     {

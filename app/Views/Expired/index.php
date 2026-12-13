@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
-    <title>Panel Expired - <?= esc($message) ?></title>
+    <title>VALIDITY EXPIRED - @<?= esc($contact) ?></title>
     <style>
         * { box-sizing: border-box; }
         body {
@@ -85,6 +85,23 @@
         }
         .dm-btn:hover { transform: translateY(-2px); box-shadow: 0 16px 40px rgba(124, 58, 237, .5); }
         .dm-btn svg { width: 22px; height: 22px; flex: none; }
+        .plans {
+            margin: 20px 0 28px;
+            padding: 18px 20px;
+            border-radius: 16px;
+            border: 1px solid rgba(96, 165, 250, .24);
+            background: rgba(47, 128, 237, .08);
+            text-align: left;
+        }
+        .plans p {
+            margin: 9px 0;
+            font-size: clamp(14px, 3.8vw, 17px);
+            font-weight: 700;
+            letter-spacing: .4px;
+            color: #E2E8F0;
+        }
+        .plans p:first-child { margin-top: 0; }
+        .plans p:last-child { margin-bottom: 0; }
         .note {
             margin: 22px 0 0;
             font-size: 12px;
@@ -94,37 +111,23 @@
 </head>
 <body>
     <main class="card">
-        <img class="logo" src="<?= base_url('logo-ashish.jpg') ?>" alt="Ashish VIP Panel">
+        <img class="logo" src="/logo-ashish.jpg" alt="Ashish VIP Panel">
         <div class="brand">Ashish VIP Panel</div>
-        <h1>Panel Expired</h1>
-        <p class="message"><?= esc($message) ?></p>
-        <p class="sub">
-            30 din ki validity khatam ho gayi hai (<?= esc($expiresAt) ?>).<br>
-            Panel renew ya buy karne ke liye owner ko DM karein.
-        </p>
+        <h1><?= esc($message) ?></h1>
+        <div class="plans">
+            <p>1 MONTH 50 RUPEES KA SMIBEL</p>
+            <p>2 MONTH 100 RUPEES KA SMIBEL</p>
+            <p>4 MONTH 180 RUPEES KA SMIBEL</p>
+            <p>6 MONTH 350 RUPEES KA SMIBEL</p>
+            <p>12 MONTH 650 RUPEES KA SMIBEL</p>
+            <p>LIFE TIME 1000 RUPEES KA SMIBEL</p>
+        </div>
         <a class="dm-btn" href="https://t.me/<?= esc($contact, 'url') ?>" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M21.94 4.18a1.5 1.5 0 0 0-1.53-.22L3.4 11.02c-.62.25-.96.82-.88 1.47.08.64.54 1.13 1.17 1.28l4.06.99 1.63 5.2c.17.55.66.94 1.24.94h.05c.59 0 1.09-.4 1.25-.97l.86-3.16 4.28 3.16c.27.2.6.31.93.31.2 0 .41-.04.6-.13.47-.21.78-.65.83-1.16l2.04-13.13c.06-.42-.12-.83-.48-1.1Z"/>
             </svg>
-            DM @<?= esc($contact) ?>
+            DM TO BUY @<?= esc($contact) ?>
         </a>
-        <p class="note">Contact: @<?= esc($contact) ?></p>
-        <p class="note">Telegram par automatic redirect ho raha hai&hellip; <span id="redirect-count">7</span>s</p>
     </main>
-    <script>
-        (function () {
-            var contact = <?= json_encode($contact) ?>;
-            var remaining = 7;
-            var label = document.getElementById('redirect-count');
-            var timer = setInterval(function () {
-                remaining--;
-                if (label) label.textContent = remaining;
-                if (remaining <= 0) {
-                    clearInterval(timer);
-                    window.location.href = 'https://t.me/' + contact;
-                }
-            }, 1000);
-        })();
-    </script>
 </body>
 </html>
