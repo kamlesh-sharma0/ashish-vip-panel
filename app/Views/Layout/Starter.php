@@ -28,7 +28,7 @@
     <?= link_tag('assets/css/natacode.css') ?>
     <?= link_tag('assets/css/sb-admin-2.min.css') ?>
     <?= link_tag('assets/css/ashish-theme.css?v=20261214') ?>
-    <link rel="icon" type="image/svg+xml" href="<?= base_url('logo-ashish.svg') ?>">
+    <link rel="icon" type="image/jpeg" href="<?= base_url('logo-ashish.jpg') ?>">
 
     <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
     <style>
@@ -274,7 +274,7 @@
     </div>
     <div id="loader">
 			<div class="loader-ring">
-				<img class="loader-logo" src="<?= base_url('logo-ashish.svg') ?>" alt="ASHISH VIP PANEL">
+				<img class="loader-logo" src="<?= base_url('logo-ashish.jpg') ?>" alt="ASHISH VIP PANEL">
 			</div>
 			<div class="loader-title">ASHISH <span>VIP</span> PANEL LOADER</div>
 			<div class="loader-bar"><span></span></div>
@@ -294,8 +294,8 @@
         <div class="container d-flex justify-content-between align-items-center">
             <small>&copy; <?= date('Y') ?> - <?= BASE_NAME ?></small>
             <div class="social-icons">
-                <a class="text-white text-decoration-none fw-bold" href="https://t.me/DEVEL_TEAMDARK" target="_blank" rel="noopener">
-                    <i class="bi bi-telegram me-1"></i>DM: @DEVEL_TEAMDARK
+                <a class="text-white text-decoration-none fw-bold" href="https://t.me/VIBEGLINT" target="_blank" rel="noopener">
+                    <i class="bi bi-telegram me-1"></i>DM: @VIBEGLINT
                 </a>
             </div>
         </div>

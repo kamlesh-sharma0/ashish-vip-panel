@@ -14,7 +14,7 @@
                     <!-- Logo and Title -->
                     <div class="text-center mb-4">
                         <div class="logo-container mb-3 mx-auto">
-                            <img src="<?= base_url('logo-ashish.svg') ?>" alt="ASHISH VIP PANEL Logo" class="img-fluid rounded-circle" style="width: 100px; height: 100px; object-fit: cover;">
+                            <img src="<?= base_url('logo-ashish.jpg') ?>" alt="ASHISH VIP PANEL Logo" class="img-fluid rounded-circle" style="width: 100px; height: 100px; object-fit: cover;">
                         </div>
                         <h5 class="text-dark">ASHISH VIP PANEL</h5>
                     </div>

@@ -56,7 +56,7 @@ connect API for the mod client.
 
 - Panel name: **ASHISH VIP PANEL** (`BASE_NAME` in `app/Config/Constants.php`)
 - Loader title: **ASHISH VIP PANEL LOADER** (`BASE_NAME_FULL`)
-- Logo: `public/logo-ashish.svg` — replace it with your own image, or keep the
+- Logo: `public/logo-ashish.jpg` — replace it with your own image, or keep the
   file name and drop in a new SVG/PNG.
 
 ## Local development

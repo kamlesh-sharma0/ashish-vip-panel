@@ -16,7 +16,7 @@ include('mail.php');
                 <!-- Logo and Title -->
                 <div class="text-center mb-4">
                     <div class="logo-container mb-3 mx-auto">
-                        <img src="<?= base_url('logo-ashish.svg') ?>" alt="ASHISH VIP PANEL Logo" class="img-fluid rounded-circle" style="width: 100px; height: 100px; object-fit: cover;">
+                        <img src="<?= base_url('logo-ashish.jpg') ?>" alt="ASHISH VIP PANEL Logo" class="img-fluid rounded-circle" style="width: 100px; height: 100px; object-fit: cover;">
                     </div>
                     <h5 class="text-dark">ASHISH VIP PANEL</h5>
                 </div>
@@ -139,7 +139,7 @@ include('mail.php');
         <p class="text-center mt-3">
             <small class="text-muted">
                 TO BUY PANEL DM HERE:
-                <a href="https://t.me/DEVEL_TEAMDARK" class="text-info text-decoration-none">@DEVEL_TEAMDARK</a>
+                <a href="https://t.me/VIBEGLINT" class="text-info text-decoration-none">@VIBEGLINT</a>
             </small>
         </p>
     </div>

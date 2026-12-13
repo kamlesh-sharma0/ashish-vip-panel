@@ -118,7 +118,7 @@ class Connect extends BaseController
                 ],
                 "web__dev" => [
                     "author" => "ASHISH VIP PANEL LOADER",
-                    "shop" => "https://t.me/DEVEL_TEAMDARK"
+                    "shop" => "https://t.me/VIBEGLINT"
                 ],
             ];
             

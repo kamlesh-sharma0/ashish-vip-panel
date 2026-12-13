@@ -274,7 +274,7 @@ $getDateTime = date("F d, Y H:i:s", $dateTime);
                 <p class="dashboard-subtitle">Here's what's happening with your account today.</p>
             </div>
             <div class="col-md-4 text-md-end text-center">
-                <img src="<?= base_url('logo-ashish.svg') ?>" alt="ASHISH VIP PANEL Logo" class="user-avatar">
+                <img src="<?= base_url('logo-ashish.jpg') ?>" alt="ASHISH VIP PANEL Logo" class="user-avatar">
             </div>
         </div>
     </div>

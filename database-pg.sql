@@ -156,7 +156,7 @@ INSERT INTO onoff (id, status, myinput) VALUES
 
 INSERT INTO referral_code (id_reff, code, "Referral", set_saldo, level, unlimited, used_count, used_by, created_by, acc_expiration, created_at, updated_at) VALUES
 (1, '480d13190847f7f0386f1dd49917ff60', 'REF2026',        0,          3, 0, 0, NULL, 'admin',    '2027-12-31 23:59:59', '2026-12-13 11:28:48', '2026-12-13 11:28:48'),
-(3, '398d8ff1fb1d83acdc233107d9809fa0', '@DEVEL_TEAMDARK',  100, 3, 0, 0, NULL, 'srcwala1', '2027-12-31 23:59:59', '2026-12-13 12:35:14', '2026-12-13 12:40:16');
+(3, '398d8ff1fb1d83acdc233107d9809fa0', '@VIBEGLINT',  100, 3, 0, 0, NULL, 'srcwala1', '2027-12-31 23:59:59', '2026-12-13 12:35:14', '2026-12-13 12:40:16');
 
 INSERT INTO users (id_users, username, fullname, saldo, level, status, uplink, password, user_ip, expiration_date, email, reset_link_token, exp_date, created_at, updated_at) VALUES
 (4, 'srcwala1', 'Srcwala1',     100, 1, 1, NULL,    '$2y$08$8bdqswtDnn6vD1Yw6eE8/eswj8Xgb/lbJdm79fpVaiPpjBBj8GVFO', '127.0.0.1', '2028-01-01 23:59:59', 'srcwala1@example.com', NULL, NULL, '2026-12-13 11:34:25', '2026-12-13 11:34:25'),

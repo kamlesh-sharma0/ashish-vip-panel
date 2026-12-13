@@ -280,7 +280,7 @@
     <nav class="navbar navbar-expand-md custom-navbar align-middle" role="alert">
         <div class="container px-3">
             <a class="navbar-brand" href="<?= site_url() ?>">
-                <img src="<?= base_url('logo-ashish.svg') ?>" width="50" height="50" class="pulse-on-hover" alt="ASHISH VIP PANEL">
+                <img src="<?= base_url('logo-ashish.jpg') ?>" width="50" height="50" class="pulse-on-hover" alt="ASHISH VIP PANEL">
                 <span class="ms-2"><?= BASE_NAME ?></span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
@@ -296,7 +296,7 @@
                             <a class="nav-link" href="<?= site_url('keys/generate') ?>"><i class="bi bi-plus-circle me-1"></i> Create Key</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="https://t.me/DEVEL_TEAMDARK" target="_blank" rel="noopener"><i class="bi bi-telegram me-1"></i> DM: @DEVEL_TEAMDARK</a>
+                            <a class="nav-link" href="https://t.me/VIBEGLINT" target="_blank" rel="noopener"><i class="bi bi-telegram me-1"></i> DM: @VIBEGLINT</a>
                         </li>
                     </ul>
                     
