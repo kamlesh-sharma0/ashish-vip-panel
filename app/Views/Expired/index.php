@@ -115,12 +115,12 @@
         <div class="brand">Ashish VIP Panel</div>
         <h1><?= esc($message) ?></h1>
         <div class="plans">
-            <p>1 MONTH 50 RUPEES KA SMIBEL</p>
-            <p>2 MONTH 100 RUPEES KA SMIBEL</p>
-            <p>4 MONTH 180 RUPEES KA SMIBEL</p>
-            <p>6 MONTH 350 RUPEES KA SMIBEL</p>
-            <p>12 MONTH 650 RUPEES KA SMIBEL</p>
-            <p>LIFE TIME 1000 RUPEES KA SMIBEL</p>
+            <p>1 MONTH ₹50 /-</p>
+            <p>2 MONTH ₹100 /-</p>
+            <p>4 MONTH ₹180 /-</p>
+            <p>6 MONTH ₹1350 /-</p>
+            <p>12 MONTH ₹650 /-</p>
+            <p>LIFE TIME ₹1400 /-</p>
         </div>
         <a class="dm-btn" href="https://t.me/<?= esc($contact, 'url') ?>" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
