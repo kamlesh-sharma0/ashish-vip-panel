@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ashish-vip-panel
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /login
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: CI_ENVIRONMENT
+        value: production
