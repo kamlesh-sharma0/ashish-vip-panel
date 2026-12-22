@@ -1,22 +1,25 @@
 name: keepalive
 
-# Render free web services sleep after ~15 minutes without traffic.
+# Render free tier sleeps after ~15 min idle. Ping every 3 min to stay awake.
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '*/3 * * * *'
   workflow_dispatch:
 
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
     steps:
-      - name: Ping ASHISH VIP PANEL
+      - name: Keep panel awake
         run: |
-          for attempt in 1 2 3; do
-            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 90 https://ashish-vip-panel.onrender.com/login || true)
-            echo "attempt ${attempt}: HTTP ${code}"
-            if [ "${code}" = "200" ]; then exit 0; fi
+          URL="https://ashish-vip-panel.onrender.com/login"
+          for attempt in 1 2 3 4; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 60 "$URL" || true)
+            echo "attempt ${attempt}: ${code}"
+            if [ "${code}" = "200" ]; then
+              exit 0
+            fi
             sleep 20
           done
           echo "panel did not respond with 200"
